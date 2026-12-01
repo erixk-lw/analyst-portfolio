@@ -1,0 +1,10 @@
+process,horizon_hours,scenario,mean_wait_minutes,replications,scenario_change,thesis_table
+Ambulance transfer,24,As-is,62.41,30,One ambulance and one transfer position,4.43
+Ambulance transfer,24,Reduced,99.93,30,One ambulance and one transfer position with a longer transfer cycle,4.43
+Ambulance transfer,24,Increased,4.09,30,Two ambulances and two transfer positions at baseline cycle times,4.43
+Medical screening,24,As-is,27.14,30,One screening position and team,4.42
+Medical screening,24,Reduced,52.86,30,One screening position and team with longer screening durations,4.42
+Medical screening,24,Increased,1.74,30,Two screening positions and teams at baseline service times,4.42
+Bathing,72,As-is,1115.48,30,Two bathing and two toilet facilities,4.45
+Bathing,72,Reduced,1631.61,30,One bathing and one toilet facility,4.45
+Bathing,72,Increased,599.67,30,Three bathing and three toilet facilities,4.45

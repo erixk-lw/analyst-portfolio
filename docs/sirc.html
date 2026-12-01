@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SIRC Integrated Database | Erick Lasius</title><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header><a class="wordmark" href="index.html">Erick Lasius</a>
+        <nav aria-label="Portfolio">
+            <a href="index.html#work">Case studies</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="headline">
+            <p class="eyebrow">Small Island Research Centre · Universiti Malaysia Sabah</p>
+            <h1>Finding an island’s research records</h1>
+            <p class="lead">An island can have publications, media, and geographic information. 
+                A research user needs a way to move from the island name to the right set of records.</p>
+            </section>
+            <section class="casegrid">
+                <h2>My contribution</h2>
+                <div class="tablewrap">
+                    <p>As a web development intern and research assistant, I built and maintained 
+                        database-backed web features using PHP, JavaScript, Bootstrap, and PostgreSQL. 
+                        My work included organizing research data, testing features, documenting 
+                        the system, and supporting users.</p>
+                    </div>
+                </section>
+                <section class="casegrid">
+                    <h2>A lookup worth testing</h2>
+                    <div class="tablewrap">
+                        <p>Consider two islands with similar names. A name helps the user find a 
+                            starting point. A stable record ID lets the application retrieve the 
+                            intended island’s details. A second case matters just as much: an island 
+                            can exist before any publications have been linked.
+                        </p>
+                        <p>This portfolio example focuses on the question a researcher 
+                            can answer: “Do we have a record for this island, and what publications 
+                            are attached to it?”
+                        </p>
+                    </div>
+                </section>
+                <section class="casegrid">
+                    <h2>How I would check it</h2>
+                    <div class="tablewrap">
+                        <div class="scroller">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Example user action</th>
+                                        <th>Expected evidence</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                        Select one of two similarly named islands
+                                        </td>
+                                        <td>
+                                            The details and publication links belong to the selected ID.
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Look up an island with no linked publication</td>
+                                        <td>The island remains visible and its publication count is zero.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p>These are retrospective acceptance criteria. The companion SQL exercise uses invented 
+                            island names and a simplified data model.</p>
+                        </div>
+                    </section>
+                    <section class="casegrid">
+                        <h2>Outcome and next measure</h2>
+                        <div class="tablewrap">
+                        <p>The project produced a web system for research data, with user documentation and support. 
+                            To evaluate retrieval time, I would ask users to complete the same lookup using their 
+                            prior workflow and the database, then compare time to the first correct record 
+                            and count incorrect selections.</p>
+                        </div>
+                    </section>
+                    <a class="back" href="index.html#work">All case studies</a>
+                </main>
+                <footer>
+                    <span>Erick Lasius · Sabah, Malaysia</span>
+                    <a href="https://www.linkedin.com/in/ericklasius">Connect on LinkedIn</a>
+                </footer>
+            </body>
+            </html>
